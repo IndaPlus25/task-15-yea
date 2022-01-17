@@ -1,15 +1,15 @@
 ### Deadline:
-This work should be completed before the exercise on **Friday 5th February**.
+This work should be completed before the exercise on **Friday 4th February**.
 
 ### Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-20/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
 
 ### Preparation
 You must read and answer the questions in the OLI material:
 
-- Read [Module 5: Stacks](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=d6b30f2eac1f088848253b52b0125955) note: OLI material is underdevelopment through period 3!
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht20`
+- Read [Module 5: Stacks](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba71ac1f0888432d15ea6131c858)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
 
 Self-study regular expressions:
 - Follow this [Tutorial on Regular Expressions](http://www.vogella.com/tutorials/JavaRegularExpressions/article.html)
