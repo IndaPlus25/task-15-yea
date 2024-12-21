@@ -1,31 +1,33 @@
 # Stacks
+
 One key idea is that we use primitive datastructures to build more sophisticated datastructures. With stacks, we can choose to implement them using an array or a linked list. There are pros and cons for both implementations, but the main attractions of using a linked list are: all of the stack operations happen at the top of the stack, which can be modeled using the head element of a linked list (which is a constant timecost O(1)); and we do not have to be concerned about the size of the list as it will dynamically grow with no implications (as long as there is free memory).
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 2nd February**.
+
+This work should be completed before the exercise on **Friday 31st January**.
 
 ### 👩‍🏫 Instructions
+
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer all questions in Module 6: [Stacks](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/stacks)
-- You can access the OLI material both:
-  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
-  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/stacks)- Self-study regular expressions:
-- Follow this [Tutorial on Regular Expressions](http://www.vogella.com/tutorials/JavaRegularExpressions/article.html)
 
+- Review the lecture slides on [Stacks](https://docs.google.com/presentation/d/1ykugSdZ9f_Dg1afkWFYNBADJ0i-VNkuEubM1gffUioY/edit#slide=id.p) and [Interfaces](https://docs.google.com/presentation/d/1Xtl94-BrEkRuVsvqE06w8rhQ5F9biHG_5nubtAadNl8/edit#slide=id.p)
+- Read and answer all questions in Module 6: [Stacks](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/lesson/hyn0i_stacks_wf4pj?request_path=%2Fsections%2Fdd1338_ht24_algorithms_and_dat)
 
 ### ✅ Learning Goals
-* Creating interfaces within inheritance relationships
-* Implementing a stack in Java
-* Estimating the time complexity of operations on a stack
+
+- Creating interfaces within inheritance relationships
+- Implementing a stack in Java
+- Estimating the time complexity of operations on a stack
 
 ### 🚨 Troubleshooting Guide
+
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
@@ -33,6 +35,7 @@ We encourage you to discuss with your course friends, but **do not share answers
 ### 🏛 Assignment
 
 #### Task 15.1 - Create a Stack Interface
+
 A stack is an abstract data type (in Java "collection") that usually supports
 at least the 5 methods outlined below. Note that `T` is a generic type
 parameter.
@@ -78,6 +81,7 @@ code.
 > in the method headers!
 
 #### Task 15.2 - Create an implementation of Stack
+
 Write a class that implements the `Stack` interface. Testing is crucial when
 implementing something like this, it may be a good idea to skip ahead to the
 [testing section](#testing) and implement the tests first!
@@ -108,6 +112,7 @@ of that single concrete class may become quite polluted.
 > `LinkedList`.**
 
 #### Task 15.3 - Evaluation of postfix expressions
+
 A stack is a very useful data type that, among other things, is used to
 implement method calls in programming languages. This week's assignment is not
 to implement a whole language however, but it does involve similar concepts. One
@@ -170,7 +175,9 @@ that you implemented in the previous exercise!
 > `php` engine should work well enough).
 
 ### Testing
+
 #### Stack
+
 In the testing this week, you will be using what you learned about inheritance
 last week to make testing different implementations of the `Stack` interface
 painless. Well, you will only be testing one implementation, but the technique
@@ -204,11 +211,13 @@ extend the class with your own test class `LinkedListTest`.
 > (as `LinkedListTest.setUp` overrides it) and you will get strange failures.
 
 #### Postfix
+
 You have been given the whole test class for the `Postfix` class (found at
 [src/PostfixTest.java](src/PostfixTest.java)). Make sure your implementation
 passes these tests.
 
 ### 🙏 Acknowledgment
+
 This task was designed by:               <br>
 Simon Larsén                             <br>
 Anton Lyxell                             <br>
