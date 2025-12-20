@@ -4,17 +4,17 @@ One key idea is that we use primitive datastructures to build more sophisticated
 
 ### 💀 Deadline
 
-This work should be completed before the exercise on **Friday 31st January**.
+This work should be completed before the exercise on **Friday 30th January**.
 
 ### 👩‍🏫 Instructions
 
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-25/course-instructions#assignments).
 
 ### 📝 Preparation
 
 - Review the lecture slides on [Stacks](https://docs.google.com/presentation/d/1ykugSdZ9f_Dg1afkWFYNBADJ0i-VNkuEubM1gffUioY/edit#slide=id.p) and [Interfaces](https://docs.google.com/presentation/d/1Xtl94-BrEkRuVsvqE06w8rhQ5F9biHG_5nubtAadNl8/edit#slide=id.p)
-- Read and answer all questions in Module 6: [Stacks](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/lesson/hyn0i_stacks_wf4pj?request_path=%2Fsections%2Fdd1338_ht24_algorithms_and_dat)
+- Read and answer all questions in Module 6: [Stacks](https://qbl.sys.kth.se/sections/dd1338_algorithms_and_data_str/container/stacks)
 
 ### ✅ Learning Goals
 
@@ -26,11 +26,19 @@ For instructions on how to do and submit the assignment, please see the
 
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-25/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-25/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+
+### 🗺️ Make a Plan
+
+- Check your feedback on last week's issue tracker for a review and tips!
+- Open issues for your plan in the [issue tracker](/../../issues).
+- Commit at least once per issue.
+- Reference issues from commit messages using `Fixes #N` to automatically close them.
+- Read more about it [here](https://gits-15.sys.kth.se/inda-25/course-instructions/blob/main/ice-guide.md).
 
 ### 🏛 Assignment
 
@@ -80,6 +88,8 @@ code.
 > practice to _leave out_ the visibility, so we did not simply forget about it
 > in the method headers!
 
+[Open an issue for Task 15.1](../../issues/new?title=Task%2015.1%20-%20Create%20a%20Stack%20Interface)
+
 #### Task 15.2 - Create an implementation of Stack
 
 Write a class that implements the `Stack` interface. Testing is crucial when
@@ -110,6 +120,8 @@ of that single concrete class may become quite polluted.
 > starting to implement the `Stack` interface. **You are of course allowed to
 > implement the `Stack` from scratch, but the class should still be called
 > `LinkedList`.**
+
+[Open an issue for Task 15.2](../../issues/new?title=Task%2015.2%20-%20Create%20an%20implementation%20of%20Stack)
 
 #### Task 15.3 - Evaluation of postfix expressions
 
@@ -174,6 +186,8 @@ that you implemented in the previous exercise!
 > specific flavor of regex used by Java is not available, but the default choice
 > `php` engine should work well enough).
 
+[Open an issue for Task 15.3](../../issues/new?title=Task%2015.3%20-%20Evaluation%20of%20postfix%20expressions)
+
 ### Testing
 
 #### Stack
@@ -210,11 +224,15 @@ extend the class with your own test class `LinkedListTest`.
 > first line in `LinkedListTest.setUp`. Otherwise, `StackTest.setUp` won't run
 > (as `LinkedListTest.setUp` overrides it) and you will get strange failures.
 
+[Open an issue for Stack Testing](../../issues/new?title=Stack%20Testing)
+
 #### Postfix
 
 You have been given the whole test class for the `Postfix` class (found at
 [src/PostfixTest.java](src/PostfixTest.java)). Make sure your implementation
 passes these tests.
+
+[Open an issue for Postfix Testing](../../issues/new?title=Postfix%20Testing)
 
 ### 🙏 Acknowledgment
 
